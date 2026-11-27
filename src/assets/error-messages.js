@@ -1,4 +1,4 @@
 export const ERROR_MESSAGES = {
-  stringError: "gimme a string maaaan !!!",
-  connectionError: "Could not connect to the thing ...",
+  stringError: "Needs to be a string",
+  connectionError: "Could not connect",
 };
