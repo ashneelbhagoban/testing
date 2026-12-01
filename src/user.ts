@@ -7,7 +7,7 @@ type User = {
 };
 
 const checkEmail = (inputEmail : string): boolean => {
-    if(inputEmail !== "string") {
+    if(typeof inputEmail !== "string") {
         return false;
     }else{
         return true;

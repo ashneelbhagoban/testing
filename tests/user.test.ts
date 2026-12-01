@@ -18,11 +18,10 @@ describe("user functions", ()=>{
     });
 
     it("should throw an error if email is undefined ", () =>{
-        const newUser = createUser({
+        expect(() => createUser({
             avatar: "image.jpeg",
             email: undefined,
             name: "userOne"
-        })
-        expect(()=>createUser(newUser)).toThrow(ERROR_MESSAGES.emailError);
+        })).toThrow(Error(ERROR_MESSAGES.emailError));
     })
 })
