@@ -25,7 +25,7 @@ export function createUser(input: any): User {
         return createdUser
 
     } else {
-        throw Error("email is not valid")
+        throw Error("invalid email")
     }
 }
 
