@@ -16,7 +16,7 @@ import { ERROR_MESSAGES } from "../src/assets/error-messages";
       [null, "null was passed"],
       [{name: "bob"}, "an object"],
       [["bob", "mary"], "an array"]
-    ]) ("throws error when %s is passed", (input: unknown, description: string) => {
+    ]) ("throws error when %s is passed", (input: unknown, _description: string) => {
       expect(() => sayHello(input as string)).toThrow(ERROR_MESSAGES.stringError);
     });
   //   it("should throw an error if I provide a number", () => {
