@@ -15,7 +15,7 @@ describe("tests for sayHello function with different values", () => {
         [{name: "bob"}, "an object"],
         [["bob",'mary'], 'an array']
     ])("throws error when %s is passed", (input: unknown, description: string)=>{
-        expect(() => sayHello(input as string)).toThrow(ERROR_MESSAGES.stringError);
+        expect(() => sayHello(input as string)).toThrow(ERROR_MESSAGES.stringError );
     });
 
     // it("should return an error if called with a boolean value", ()=>(
