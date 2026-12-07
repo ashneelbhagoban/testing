@@ -7,7 +7,7 @@ describe("tests for sayHello function with different values", () => {
         const r = sayHello("bob");
         expect(r).toBe("Hello BOB");
     });
-
+// hi
     it.each([
         [12,"a number"],
         [true, "boolean"],
